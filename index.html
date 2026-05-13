@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul Halaman -->
+    <title>Profil Pribadi Saya</title>
+
+    <style>
+
+        /* Reset sederhana */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #daf7c4;
+            color: #333;
+            padding: 20px;
+        }
+
+        /* Container utama */
+        .container{
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(214, 83, 83, 0.1);
+        }
+
+        /* Header */
+        .header{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header img{
+            border-radius: 50%;
+            margin-top: 10px;
+        }
+
+        /* Layout menggunakan GRID */
+        .content{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        /* Card */
+        .card{
+            background-color: #fafafa;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        h2{
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        p{
+            margin-bottom: 10px;
+        }
+
+        /* Tabel */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td{
+            border: 1px solid #999;
+        }
+
+        th, td{
+            padding: 10px;
+            text-align: left;
+        }
+
+        th{
+            background-color: #eaeaea;
+        }
+
+        /* Form */
+        form{
+            display: flex;
+            flex-direction: column;
+        }
+
+        input{
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        button{
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #45a049;
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 768px){
+
+            .content{
+                grid-template-columns: 1fr;
+            }
+
+            body{
+                padding: 10px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header" id="profil" title="Bagian Profil">
+
+            <h1>Profil Pribadi Saya</h1>
+
+            <!-- Gambar Profil -->
+            <!-- Pastikan file gambar ada dalam folder project -->
+            <img src="salwa.jpeg"
+                 alt="Foto Profil"
+                 width="150"
+                 height="150">
+
+        </div>
+
+        <!-- Isi Konten -->
+        <div class="content">
+
+            <!-- Biodata -->
+            <div class="card" class="biodata">
+
+                <h2>Informasi Pribadi</h2>
+
+                <!-- Paragraf -->
+                <p><b>Nama Lengkap:</b> Salwa Putri Ihsan</p>
+
+                <p><b>NIM:</b> 246250007</p>
+
+                <p><b>Hobi:</b> Bernyanyi</p>
+
+                <!-- Tabel -->
+                <table>
+
+                    <tr>
+                        <th>Data</th>
+                        <th>Keterangan</th>
+                    </tr>
+
+                    <tr>
+                        <td>Nama</td>
+                        <td>Salwa Putri Ihsan</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tanggal Lahir</td>
+                        <td>30 April 2006</td>
+                    </tr>
+
+                    <tr>
+                        <td>Alamat</td>
+                        <td>Tinggede Selatan</td>
+                    </tr>
+
+                    <tr>
+                        <td>Email</td>
+                        <td>salwaputriihsan@gmail.com</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <!-- Hobi dan Form -->
+            <div class="card">
+
+                <h2>Daftar Hobi</h2>
+
+                <!-- Unordered List -->
+                <ul>
+                    <li>Bernyanyi</li>
+                    <li>Mendesain</li>
+                    <li>Mendengar Musik</li>
+                </ul>
+
+                <br>
+
+                <h2>Daftar Aktifitas</h2>
+                <!-- Ordered List -->
+                <ol>
+                    <li>Mengerjakan Pekerjaan Rumah</li>
+                    <li>Mengerjakan Tugas</li>
+                    <li>Menonton Drama</li>
+                </ol>
+
+                <br>
+
+                <h2>Formulir</h2>
+
+                <!-- Form -->
+                <form>
+
+                    <label>Nama:</label>
+                    <input type="text" placeholder="Masukkan nama">
+
+                    <label>Email:</label>
+                    <input type="email" placeholder="Masukkan email">
+
+                    <label>Jenis Kelamin:</label>
+
+                    <div>
+                        <input type="radio" name="jk"> Laki-laki
+                        <input type="radio" name="jk"> Perempuan
+                    </div>
+
+                    <br>
+
+                    <label>Hobi:</label>
+
+                    <div>
+                        <input type="checkbox"> Bernyanyi
+                        <input type="checkbox"> Mendesain
+                        <input type="checkbox"> Gaming
+                    </div>
+
+                    <br>
+
+                    <button type="submit">
+                        Submit
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
